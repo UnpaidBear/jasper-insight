@@ -1,0 +1,17 @@
+# Python validation artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated site output
+_site/
+dist/
+build/
