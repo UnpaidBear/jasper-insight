@@ -1,41 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Interconnected enterprise architecture capabilities</title>
+  <desc id="description">Strategy, Business, Domains, Governance, Platforms and Data Products form an interoperable ring around Common Business Semantics.</desc>
   <defs>
-    <linearGradient id="line" x1="120" y1="100" x2="480" y2="400" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#5AD9C6" stop-opacity=".58"/>
-      <stop offset="1" stop-color="#74C8ED" stop-opacity=".12"/>
+    <linearGradient id="hub-link" x1="140" y1="100" x2="460" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AD9C6" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#74C8ED" stop-opacity=".48"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop stop-color="#45BDB2" stop-opacity=".17"/>
+    <radialGradient id="network-glow" cx="300" cy="250" r="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45BDB2" stop-opacity=".14"/>
       <stop offset="1" stop-color="#45BDB2" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <circle cx="308" cy="248" r="205" fill="url(#glow)"/>
-  <g stroke="url(#line)" stroke-width="1">
-    <path d="M296 242 142 122m154 120 150-87m-150 87 148 108M296 242 162 356m134-114 9 166m-9-166 14-198M142 122 73 210m69-88 132-80m168 93 71 91m-71-91-6 153m74-62-44 133m-246-3-135 10m282 68 143-75m-143 75L305 474"/>
-    <path d="m73 210 89 146m-89-146 223 32m177-120-25 241m25-241L288 42m9 200 200 0m-200 0-153 232"/>
+
+  <rect width="600" height="500" fill="url(#network-glow)"/>
+
+  <g stroke="url(#hub-link)" stroke-width="1.5" stroke-linecap="round">
+    <line x1="300" y1="139" x2="300" y2="178"/>
+    <line x1="396.128819820" y1="194.5" x2="362.353829072" y2="214"/>
+    <line x1="396.128819820" y1="305.5" x2="362.353829072" y2="286"/>
+    <line x1="300" y1="361" x2="300" y2="322"/>
+    <line x1="203.871180180" y1="305.5" x2="237.646170928" y2="286"/>
+    <line x1="203.871180180" y1="194.5" x2="237.646170928" y2="214"/>
   </g>
-  <g fill="#0B171D" stroke="#5AD9C6" stroke-width="1.3">
-    <circle cx="296" cy="242" r="8" fill="#5AD9C6"/>
-    <circle cx="142" cy="122" r="5"/><circle cx="446" cy="155" r="5"/>
-    <circle cx="444" cy="350" r="5"/><circle cx="162" cy="356" r="5"/>
-    <circle cx="305" cy="408" r="5"/><circle cx="310" cy="44" r="5"/>
-    <circle cx="73" cy="210" r="4"/><circle cx="205" cy="42" r="4"/>
-    <circle cx="517" cy="246" r="4"/><circle cx="473" cy="379" r="4"/>
-    <circle cx="27" cy="366" r="4"/><circle cx="448" cy="454" r="4"/>
+
+  <g stroke="#5AD9C6" stroke-opacity=".62" stroke-width="1.7" stroke-linecap="round">
+    <line x1="340.703193978" y1="115.5" x2="396.128819820" y2="147.5"/>
+    <line x1="436.832013798" y1="218" x2="436.832013798" y2="282"/>
+    <line x1="396.128819820" y1="352.5" x2="340.703193978" y2="384.5"/>
+    <line x1="259.296806022" y1="384.5" x2="203.871180180" y2="352.5"/>
+    <line x1="163.167986202" y1="282" x2="163.167986202" y2="218"/>
+    <line x1="203.871180180" y1="147.5" x2="259.296806022" y2="115.5"/>
   </g>
-  <g font-family="Arial, sans-serif" font-size="10" letter-spacing="1.1">
-    <g fill="#0B151B" fill-opacity=".96" stroke="#315354" stroke-opacity=".7">
-      <rect x="107" y="91" width="68" height="17" rx="2"/>
-      <rect x="280" y="8" width="66" height="17" rx="2"/>
-      <rect x="418" y="125" width="64" height="17" rx="2"/>
-      <rect x="480" y="370" width="104" height="17" rx="2"/>
-      <rect x="106" y="369" width="83" height="17" rx="2"/>
-      <rect x="276" y="423" width="72" height="17" rx="2"/>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(300 250)">
+      <circle r="72" fill="#10262A" stroke="#74C8ED" stroke-width="1.5"/>
+      <text y="-6" fill="#D5E9E6" font-size="12" font-weight="600" letter-spacing=".8">COMMON</text>
+      <text y="11" fill="#D5E9E6" font-size="12" font-weight="600" letter-spacing=".8">BUSINESS</text>
+      <text y="28" fill="#5AD9C6" font-size="11" letter-spacing=".8">SEMANTICS</text>
     </g>
-    <g fill="#B5D5D0">
-      <text x="112" y="104">BUSINESS</text><text x="424" y="138">DOMAINS</text>
-      <text x="486" y="383">DATA PRODUCTS</text><text x="112" y="382">GOVERNANCE</text>
-      <text x="282" y="436">PLATFORMS</text><text x="285" y="21">STRATEGY</text>
+
+    <g transform="translate(300 92)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="4" fill="#C8DEDB" font-size="12" font-weight="600" letter-spacing=".8">STRATEGY</text>
+    </g>
+
+    <g transform="translate(436.832013798 171)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="4" fill="#C8DEDB" font-size="12" font-weight="600" letter-spacing=".8">DOMAINS</text>
+    </g>
+
+    <g transform="translate(436.832013798 329)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="-3" fill="#C8DEDB" font-size="11" font-weight="600" letter-spacing=".5">DATA</text>
+      <text y="13" fill="#C8DEDB" font-size="11" font-weight="600" letter-spacing=".5">PRODUCTS</text>
+    </g>
+
+    <g transform="translate(300 408)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="4" fill="#C8DEDB" font-size="11" font-weight="600" letter-spacing=".5">PLATFORMS</text>
+    </g>
+
+    <g transform="translate(163.167986202 329)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="4" fill="#C8DEDB" font-size="10" font-weight="600" letter-spacing=".25">GOVERNANCE</text>
+    </g>
+
+    <g transform="translate(163.167986202 171)">
+      <circle r="47" fill="#0E2024" stroke="#5AD9C6" stroke-width="1.5"/>
+      <text y="4" fill="#C8DEDB" font-size="12" font-weight="600" letter-spacing=".8">BUSINESS</text>
     </g>
   </g>
 </svg>
