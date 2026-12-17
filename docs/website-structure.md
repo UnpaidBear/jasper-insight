@@ -8,7 +8,7 @@ The site is a small, multi-page static website. Each public page is a standalone
 | --- | --- |
 | `index.html` | Positioning, experience, selected capabilities and a route to the showcase |
 | `expertise.html` | Business outcomes for the eight architecture and engineering capabilities |
-| `showcase.html` | The independent portal proof of concept and two in-development initiatives |
+| `showcase.html` | Four published architecture showcases, the private ISO 20022 explorer and two in-development initiatives |
 | `insights.html` | Future article themes; no articles are represented as published |
 | `about.html` | Founder profile, experience and industry background |
 | `contact.html` | Contact invitation with the confirmed business email and location |
@@ -23,7 +23,7 @@ The site is a small, multi-page static website. Each public page is a standalone
 - `.github/copilot-instructions.md` records content accuracy and maintenance constraints.
 - `scripts/validate_site.py` checks local links, fragments, referenced assets and basic document requirements.
 
-Showcase items and future insight topics are ordinary semantic HTML sections. Published showcases link to both their architecture portal and GitHub repository, with interactive demonstrators linked where available. Add entries in their existing page grids, preserve the distinction between live and in-development work, and do not introduce a content system until the site needs one.
+Showcase items and future insight topics are ordinary semantic HTML sections. Public showcases use the shared two-column `.showcase-card` layout and matching illustration ratio, industry/status labels, capability tags, repository link and portal action; optional resource links sit above the aligned actions. Preserve the distinction between published, private and in-development work, and do not introduce a content system until the site needs one.
 
 ## Hosting boundary
 
