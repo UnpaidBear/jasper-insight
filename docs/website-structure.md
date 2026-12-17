@@ -8,7 +8,7 @@ The site is a small, multi-page static website. Each public page is a standalone
 | --- | --- |
 | `index.html` | Positioning, experience, selected capabilities and a route to the showcase |
 | `expertise.html` | Business outcomes for the eight architecture and engineering capabilities |
-| `showcase.html` | Four published architecture showcases, the private ISO 20022 explorer and two in-development initiatives |
+| `showcase.html` | Five published architecture showcases, the private ISO 20022 explorer and two in-development initiatives |
 | `insights.html` | Future article themes; no articles are represented as published |
 | `about.html` | Founder profile, experience and industry background |
 | `contact.html` | Contact invitation with the confirmed business email and location |
