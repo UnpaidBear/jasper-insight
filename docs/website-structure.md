@@ -23,7 +23,7 @@ The site is a small, multi-page static website. Each public page is a standalone
 - `.github/copilot-instructions.md` records content accuracy and maintenance constraints.
 - `scripts/validate_site.py` checks local links, fragments, referenced assets and basic document requirements.
 
-Showcase items and future insight topics are ordinary semantic HTML sections. Add entries in their existing page grids, preserve the distinction between live and in-development work, and do not introduce a content system until the site needs one.
+Showcase items and future insight topics are ordinary semantic HTML sections. Published showcases link to both their architecture portal and GitHub repository, with interactive demonstrators linked where available. Add entries in their existing page grids, preserve the distinction between live and in-development work, and do not introduce a content system until the site needs one.
 
 ## Hosting boundary
 

@@ -140,6 +140,9 @@ h1, h2, h3 { font-weight: 400; }
 .showcase-summary { max-width: 715px; margin-bottom: 28px; color: #a8b4ba; font-size: 15px; line-height: 1.85; }
 .showcase-topics { max-width: 840px; display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 24px; }
 .showcase-topics span { padding: 7px 11px; border: 1px solid rgba(166, 192, 196, .16); color: #c0cbd0; font-size: 10px; }
+.showcase-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.showcase-demo-link { padding: 8px 0; font-size: 12px; }
+.showcase-semantic-link { margin: -4px 0 24px; }
 .showcase-note { max-width: 700px; display: flex; gap: 12px; align-items: start; margin: 5px 0 28px; padding: 14px; background: rgba(8, 15, 19, .45); }
 .note-mark { flex: 0 0 18px; width: 18px; height: 18px; border: 1px solid #728c91; border-radius: 50%; color: #a6c2c1; font-size: 11px; line-height: 16px; text-align: center; }
 .showcase-note p { margin: 0; color: #9aa8ad; font-size: 11px; line-height: 1.7; }
