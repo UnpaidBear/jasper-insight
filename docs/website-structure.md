@@ -23,7 +23,7 @@ The site is a small, multi-page static website. Each public page is a standalone
 - `.github/copilot-instructions.md` records content accuracy and maintenance constraints.
 - `scripts/validate_site.py` checks local links, fragments, referenced assets and basic document requirements.
 
-Showcase items and future insight topics are ordinary semantic HTML sections. Public showcases use the shared two-column `.showcase-card` layout and matching illustration ratio, industry/status labels, capability tags, repository link and portal action; optional resource links sit above the aligned actions. Preserve the distinction between published, private and in-development work, and do not introduce a content system until the site needs one.
+Showcase items and future insight topics are ordinary semantic HTML sections. Public showcases use the shared two-column `.showcase-card` layout and matching illustration ratio, industry/status labels, capability tags, repository link and portal action; optional resource links sit above aligned actions. Desktop card rows share a height and action baseline; small screens stack cards at natural height. Preserve the distinction between published, private and in-development work, and do not introduce a content system until the site needs one.
 
 ## Hosting boundary
 
